@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>oxpay</name>
+    <displayName><![CDATA[OxPay Crypto Payment Gateway]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Accept USDT (TRC-20, TON, BEP-20, Polygon, Arbitrum, Base, ERC-20), USDC, TON, SOL, and BTC in PrestaShop via OxPay (Non-Custodial Direct Wallet or Custodial Vault).]]></description>
+    <author><![CDATA[OxWallet / OxLabs]]></author>
+    <tab><![CDATA[payments_gateways]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+    <limited_countries></limited_countries>
+</module>

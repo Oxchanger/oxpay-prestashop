@@ -1,0 +1,21 @@
+{
+  "name": "oxchanger/oxpay-prestashop",
+  "description": "OxPay Crypto Payment Gateway module for PrestaShop 8 & 9 (USDT, USDC, TON, SOL, BTC - Non-Custodial or Custodial)",
+  "type": "prestashop-module",
+  "license": "MIT",
+  "homepage": "https://oxwallet.app/oxpay",
+  "authors": [
+    {
+      "name": "OxWallet / OxLabs",
+      "homepage": "https://oxwallet.app"
+    }
+  ],
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "config": {
+    "prepend-autoloader": false
+  }
+}
