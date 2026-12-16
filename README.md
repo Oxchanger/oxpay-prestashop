@@ -26,6 +26,15 @@ Native **PrestaShop 8 & 9** payment module for accepting **USDT (TRC-20, TON, BE
 - **Telegram Mini App:** https://t.me/OxWalletAppBot/wallet
 - **GitHub Repository:** https://github.com/Oxchanger/oxpay-prestashop
 
+<!-- oxpay-seo-links-v1 -->
+## Merchant Resources & Comparisons
+
+- **Founding 50 Offer (0% up to $10K, then 0.5% flat):** [OxPay Merchant Hub](https://oxwallet.app/oxpay?utm_source=github&utm_campaign=plugin_prestashop)
+- **Migrating from Custodial Gateways:** [OxPay vs Cryptomus & NOWPayments (No-KYC Comparison)](https://oxwallet.app/cryptomus-alternative?utm_source=github&utm_campaign=plugin_prestashop)
+- **No-Code Invoices & Telegram Billing:** [Hosted Crypto Payment Links (`/paylink`)](https://oxwallet.app/crypto-payment-links?utm_source=github&utm_campaign=plugin_prestashop)
+- **Instant Multi-Chain Swaps (USDT, BTC, XMR, TON, SOL):** [No-KYC Crypto Swap](https://oxwallet.app/no-kyc-crypto-swap?utm_source=github&utm_campaign=plugin_prestashop)
+- **All 25 Official MIT Plugins:** [Oxchanger/oxpay-plugins](https://github.com/Oxchanger/oxpay-plugins)
+
 ## License
 
 MIT License — see [LICENSE](LICENSE).
