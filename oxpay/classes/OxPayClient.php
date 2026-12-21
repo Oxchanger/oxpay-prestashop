@@ -144,14 +144,15 @@ class OxPayClient
             }
         }
 
-        if ('' !== $secret) {
-            if ('' === $signature || '' === $timestamp) {
-                return [false, 'Missing HMAC signature or timestamp'];
-            }
-            $expected = hash_hmac('sha256', $timestamp . '.' . $rawBody, $secret);
-            if (!hash_equals($expected, $signature)) {
-                return [false, 'Invalid HMAC signature'];
-            }
+        if ('' === trim((string) $secret)) {
+            return [false, 'Webhook secret is not configured'];
+        }
+        if ('' === $signature || '' === $timestamp) {
+            return [false, 'Missing HMAC signature or timestamp'];
+        }
+        $expected = hash_hmac('sha256', $timestamp . '.' . $rawBody, $secret);
+        if (!hash_equals($expected, $signature)) {
+            return [false, 'Invalid HMAC signature'];
         }
 
         return [true, ''];
